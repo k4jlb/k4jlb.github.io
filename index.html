@@ -14,8 +14,8 @@
       --navy-deep: #0a1929;
       --ink: #17283b;
       --muted: #5c6875;
-      --paper: #f5f4f0;
-      --white: #fff;
+            --paper: #efeee8;
+            --white: #faf9f6;
       --line: #deded8;
       --gold: #c59a53;
       --max: 1160px;
@@ -69,7 +69,7 @@
     .repo-section { padding-top: 5px; }
     .repo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 13px; }
     /* Repository cards are also full-card links and use the same click tracker. */
-    .repo-card { display: flex; min-height: 145px; flex-direction: column; padding: 18px; border: 1px solid var(--line); border-radius: 5px; background: white; color: var(--ink); text-decoration: none; box-shadow: 0 2px 9px rgba(16,36,58,.03); transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+    .repo-card { display: flex; min-height: 145px; flex-direction: column; padding: 18px; border: 1px solid var(--line); border-radius: 5px; background: var(--white); color: var(--ink); text-decoration: none; box-shadow: 0 2px 9px rgba(16,36,58,.03); transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
     .repo-card:hover { transform: translateY(-2px); border-color: #c8c5bb; box-shadow: 0 9px 21px rgba(16,36,58,.09); }
     .repo-card h3 { margin: 0 0 7px; color: var(--navy); font-size: 15px; overflow-wrap: anywhere; }
     .repo-card p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.55; }
@@ -178,7 +178,7 @@
         <div class="info-card">
           <div class="section-kicker">About</div>
           <h2>K4JLB</h2>
-          <p>Amateur radio, AllStarLink, and practical tools for the radio community.</p>
+          <p>Open-source software and practical tools for amateur radio and AllStarLink.</p>
         </div>
         <div class="info-card" id="contact">
           <div class="section-kicker">Contact</div>
