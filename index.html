@@ -341,6 +341,20 @@ async function loadRepositories() {
 
 loadRepositories();
 </script>
+<script>
+const CLICK_TRACKER_URL = "https://script.google.com/macros/s/AKfycbz4TMQ2Y1hLp3hEXlX11Rucyc1ggrYNaikWWT2l90gGkS74vGQk6CYtbJeALLPRE-ef1A/exec";
 
+document.addEventListener("click", function(event) {
+  const link = event.target.closest("a");
+  if (!link || !link.href) return;
+
+  if (new URL(link.href).hostname !== "github.com") return;
+
+  event.preventDefault();
+
+  window.location.href = CLICK_TRACKER_URL +
+    "?url=" + encodeURIComponent(link.href);
+});
+</script>
 </body>
 </html>
