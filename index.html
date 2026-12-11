@@ -3,19 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <meta name="google-site-verification" content="2mNgZVT9rKitbnbsIjA79z2z5jJcPmaPBXCvtqm-n3g">
-
-<title>K4JLB | Amateur Radio & Software</title>
+<title>K4JLB | Amateur Radio &amp; Software</title>
 
 <style>
-* {
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
 
 body {
     margin: 0;
@@ -31,21 +24,9 @@ header {
     text-align: center;
     border-bottom: 4px solid #2196f3;
 }
-
-header h1 {
-    margin: 0;
-    font-size: 2.4rem;
-}
-
-header h1 a {
-    color: white;
-    text-decoration: none;
-}
-
-header p {
-    margin: 8px 0 0;
-    color: #b8c7dc;
-}
+header h1 { margin: 0; font-size: 2.4rem; }
+header h1 a { color: white; text-decoration: none; }
+header p { margin: 8px 0 0; color: #b8c7dc; }
 
 nav {
     background: #152238;
@@ -53,17 +34,13 @@ nav {
     text-align: center;
     border-bottom: 1px solid #263b59;
 }
-
 nav a {
     color: #60a5fa;
     text-decoration: none;
     margin: 0 15px;
     font-weight: bold;
 }
-
-nav a:hover {
-    color: white;
-}
+nav a:hover { color: white; }
 
 .container {
     max-width: 1100px;
@@ -78,15 +55,8 @@ nav a:hover {
     padding: 25px;
     margin-bottom: 25px;
 }
-
-.card h2 {
-    color: #60a5fa;
-    margin-top: 0;
-}
-
-.card a {
-    color: #60a5fa;
-}
+.card h2 { color: #60a5fa; margin-top: 0; }
+.card a { color: #60a5fa; }
 
 .project {
     background: #1c2d45;
@@ -96,24 +66,16 @@ nav a:hover {
     margin: 15px 0;
     transition: background 0.2s, transform 0.2s;
 }
-
 .project:hover {
     background: #263d5b;
     transform: translateY(-2px);
 }
-
-.project h3 {
-    margin-top: 0;
-}
-
+.project h3 { margin-top: 0; }
 .project h3 a {
     color: #93c5fd;
     text-decoration: none;
 }
-
-.project p {
-    color: #d1d5db;
-}
+.project p { color: #d1d5db; }
 
 .project-link {
     display: inline-block;
@@ -124,20 +86,14 @@ nav a:hover {
     border-radius: 6px;
     text-decoration: none;
 }
-
-.project-link:hover {
-    background: #2196f3;
-}
+.project-link:hover { background: #2196f3; }
 
 #repo-list {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
     gap: 15px;
 }
-
-#repo-list .project {
-    margin: 0;
-}
+#repo-list .project { margin: 0; }
 
 footer {
     text-align: center;
@@ -146,16 +102,12 @@ footer {
     border-top: 3px solid #2196f3;
     color: #9ca3af;
 }
+footer a { color: #60a5fa; }
 
-footer a {
-    color: #60a5fa;
-}
+.whole-card { cursor: pointer; }
 
 @media (max-width: 600px) {
-    header h1 {
-        font-size: 1.8rem;
-    }
-
+    header h1 { font-size: 1.8rem; }
     nav a {
         display: inline-block;
         margin: 5px 8px;
@@ -165,7 +117,6 @@ footer a {
 </head>
 
 <body>
-
 <header>
     <h1>
         <a href="https://github.com/k4jlb" target="_blank"
@@ -185,17 +136,14 @@ footer a {
 
     <section class="card" id="about">
         <h2>Welcome to K4JLB</h2>
-
         <p>
             Amateur Radio enthusiast and software developer working with
             AllStarLink, Raspberry Pi, Linux and open-source projects.
         </p>
-
         <p>
             This website features my amateur radio projects, software
             development work, and other technical interests.
         </p>
-
         <p>
             <a href="https://github.com/k4jlb"
                target="_blank"
@@ -208,7 +156,10 @@ footer a {
     <section class="card" id="projects">
         <h2>Featured Projects</h2>
 
-        <div class="project">
+        <div class="project whole-card"
+             data-repo-url="https://github.com/k4jlb/stumpyware"
+             role="link" tabindex="0"
+             aria-label="Open the StumpyWare GitHub repository">
             <h3>StumpyWare</h3>
             <p>
                 A free add-on for AllStarLink 3 nodes, providing additional
@@ -222,7 +173,10 @@ footer a {
             </a>
         </div>
 
-        <div class="project">
+        <div class="project whole-card"
+             data-repo-url="https://github.com/AllStarLink"
+             role="link" tabindex="0"
+             aria-label="Open the AllStarLink GitHub page">
             <h3>AllStarLink</h3>
             <p>
                 Amateur radio networking and software projects involving
@@ -239,11 +193,7 @@ footer a {
 
     <section class="card" id="repositories">
         <h2>GitHub Repositories</h2>
-
-        <p>
-            Browse my public GitHub projects and repositories.
-        </p>
-
+        <p>Browse my public GitHub projects and repositories.</p>
         <div id="repo-list">
             <p>Loading GitHub repositories...</p>
         </div>
@@ -251,22 +201,18 @@ footer a {
 
     <section class="card" id="contact">
         <h2>Contact</h2>
-
         <p>
             For questions or information about my projects, contact me by email.
         </p>
-
         <p>
-            <a href="mailto:k4jlb@outlook.com">
-                k4jlb@outlook.com
-            </a>
+            <a href="mailto:k4jlb@outlook.com">k4jlb@outlook.com</a>
         </p>
     </section>
 
 </div>
 
 <footer>
-    <p>© 2026 K4JLB | Amateur Radio & Software</p>
+    <p>© 2026 K4JLB | Amateur Radio &amp; Software</p>
     <p>
         <a href="https://github.com/k4jlb"
            target="_blank"
@@ -276,29 +222,54 @@ footer a {
 
 <script>
 const CLICK_TRACKER_URL =
-"https://script.google.com/macros/s/AKfycbz4TMQ2Y1hLp3hEXlX11Rucyc1ggrYNaikWWT2l90gGkS74vGQk6CYtbJeALLPRE-ef1A/exec";
+    "https://script.google.com/macros/s/AKfycbz4TMQ2Y1hLp3hEXlX11Rucyc1ggrYNaikWWT2l90gGkS74vGQk6CYtbJeALLPRE-ef1A/exec";
 
-// Record a click without interrupting the visitor's navigation.
+// Record a click in the background. The visitor goes straight to GitHub.
 function recordProjectClick() {
     const beacon = new Image();
     beacon.src = CLICK_TRACKER_URL + "?t=" + Date.now();
 }
 
-// Count clicks on GitHub repository links.
-document.addEventListener("click", function(event) {
+// Count only links inside the Featured Projects and GitHub Repositories
+// sections. Profile links elsewhere on the website are not counted.
+function countProjectLinkClick(event) {
     const link = event.target.closest("a");
-
     if (!link || !link.href) return;
 
     try {
-        const url = new URL(link.href);
-
-        if (url.hostname === "github.com") {
+        if (new URL(link.href).hostname === "github.com") {
             recordProjectClick();
         }
     } catch (error) {
         // Ignore invalid links.
     }
+}
+
+document.getElementById("projects").addEventListener("click", countProjectLinkClick);
+document.getElementById("repo-list").addEventListener("click", countProjectLinkClick);
+
+// Make the entire featured project card clickable.
+// Clicking the View Repository link itself uses its normal link behavior.
+function openWholeProjectCard(card) {
+    const url = card.dataset.repoUrl;
+    if (!url) return;
+
+    recordProjectClick();
+    window.open(url, "_blank", "noopener,noreferrer");
+}
+
+document.querySelectorAll(".whole-card").forEach(function(card) {
+    card.addEventListener("click", function(event) {
+        if (event.target.closest("a")) return;
+        openWholeProjectCard(card);
+    });
+
+    card.addEventListener("keydown", function(event) {
+        if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            openWholeProjectCard(card);
+        }
+    });
 });
 
 // Load public repositories from GitHub.
@@ -315,7 +286,6 @@ async function loadRepositories() {
         }
 
         const repositories = await response.json();
-
         container.innerHTML = "";
 
         repositories
@@ -325,27 +295,20 @@ async function loadRepositories() {
                 card.className = "project";
                 card.style.cursor = "pointer";
 
-                // Clicking the card itself opens its repository.
+                // Clicking the body of a repository card opens that repository.
                 card.addEventListener("click", function(event) {
                     if (event.target.closest("a")) return;
 
                     recordProjectClick();
-
-                    window.open(
-                        repo.html_url,
-                        "_blank",
-                        "noopener,noreferrer"
-                    );
+                    window.open(repo.html_url, "_blank", "noopener,noreferrer");
                 });
 
                 const title = document.createElement("h3");
                 const titleLink = document.createElement("a");
-
                 titleLink.href = repo.html_url;
                 titleLink.target = "_blank";
                 titleLink.rel = "noopener noreferrer";
                 titleLink.textContent = repo.name;
-
                 title.appendChild(titleLink);
 
                 const description = document.createElement("p");
@@ -362,7 +325,6 @@ async function loadRepositories() {
                 card.appendChild(title);
                 card.appendChild(description);
                 card.appendChild(link);
-
                 container.appendChild(card);
             });
 
