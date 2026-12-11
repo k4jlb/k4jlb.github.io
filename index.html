@@ -3,7 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="google-site-verification" content="2mNgZVT9rKitbnbsIjA79z2z5jJcPmaPBXCvtqm-n3g" />    
+
+<meta name="google-site-verification" content="2mNgZVT9rKitbnbsIjA79z2z5jJcPmaPBXCvtqm-n3g">
+
 <title>K4JLB | Amateur Radio & Software</title>
 
 <style>
@@ -25,48 +27,42 @@ body {
 
 header {
     background: #080f1d;
-    padding: 48px 20px;
+    padding: 30px 20px;
     text-align: center;
-    border-bottom: 3px solid #2196f3;
+    border-bottom: 4px solid #2196f3;
 }
 
 header h1 {
     margin: 0;
-    font-size: 42px;
+    font-size: 2.4rem;
 }
 
 header h1 a {
-    color: #ffffff;
+    color: white;
     text-decoration: none;
-}
-
-header h1 a:hover {
-    color: #60a5fa;
 }
 
 header p {
-    color: #60a5fa;
     margin: 8px 0 0;
+    color: #b8c7dc;
 }
 
 nav {
+    background: #152238;
+    padding: 14px;
     text-align: center;
-    padding: 16px;
-    background: #172338;
-    position: sticky;
-    top: 0;
-    z-index: 10;
+    border-bottom: 1px solid #263b59;
 }
 
 nav a {
-    color: #ffffff;
+    color: #60a5fa;
     text-decoration: none;
-    margin: 0 12px;
+    margin: 0 15px;
     font-weight: bold;
 }
 
 nav a:hover {
-    color: #60a5fa;
+    color: white;
 }
 
 .container {
@@ -75,92 +71,94 @@ nav a:hover {
     padding: 25px 20px;
 }
 
-section {
-    margin-bottom: 28px;
-}
-
 .card {
-    background: #1e293b;
+    background: #18263b;
+    border: 1px solid #29415f;
+    border-radius: 12px;
     padding: 25px;
-    border-radius: 10px;
-    margin-bottom: 18px;
-    border: 1px solid #29374d;
+    margin-bottom: 25px;
 }
 
-.hero {
-    text-align: center;
-    padding: 32px 25px;
-}
-
-h2 {
-    color: #60a5fa;
-    margin-top: 0;
-    border-bottom: 1px solid #29374d;
-    padding-bottom: 8px;
-}
-
-h3 {
+.card h2 {
     color: #60a5fa;
     margin-top: 0;
 }
 
-a {
+.card a {
     color: #60a5fa;
-}
-
-a:hover {
-    color: #93c5fd;
-}
-
-.project-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 16px;
 }
 
 .project {
-    background: #1e293b;
+    background: #1c2d45;
+    border: 2px solid #2196f3;
+    border-radius: 10px;
     padding: 20px;
-    border-radius: 9px;
-    border: 1px solid #29374d;
-    transition: transform 0.2s, border-color 0.2s;
+    margin: 15px 0;
+    transition: background 0.2s, transform 0.2s;
 }
 
 .project:hover {
-    transform: translateY(-4px);
-    border-color: #60a5fa;
+    background: #263d5b;
+    transform: translateY(-2px);
+}
+
+.project h3 {
+    margin-top: 0;
+}
+
+.project h3 a {
+    color: #93c5fd;
+    text-decoration: none;
 }
 
 .project p {
-    font-size: 14px;
+    color: #d1d5db;
 }
 
-.project a {
+.project-link {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 8px 14px;
+    background: #1769aa;
+    color: white !important;
+    border-radius: 6px;
     text-decoration: none;
-    font-weight: bold;
+}
+
+.project-link:hover {
+    background: #2196f3;
+}
+
+#repo-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 15px;
+}
+
+#repo-list .project {
+    margin: 0;
 }
 
 footer {
-    background: #080f1d;
     text-align: center;
     padding: 25px;
-    margin-top: 40px;
-    color: #94a3b8;
-    font-size: 14px;
+    background: #080f1d;
+    border-top: 3px solid #2196f3;
+    color: #9ca3af;
+}
+
+footer a {
+    color: #60a5fa;
 }
 
 @media (max-width: 600px) {
     header h1 {
-        font-size: 34px;
+        font-size: 1.8rem;
     }
 
     nav a {
         display: inline-block;
         margin: 5px 8px;
-    }
-
-    .container {
-        padding: 15px;
     }
 }
 </style>
@@ -170,9 +168,8 @@ footer {
 
 <header>
     <h1>
-        <a href="https://github.com/k4jlb" target="_blank" rel="noopener noreferrer">
-            K4JLB
-        </a>
+        <a href="https://github.com/k4jlb" target="_blank"
+           rel="noopener noreferrer">K4JLB</a>
     </h1>
     <p>Amateur Radio • AllStarLink • Software Development</p>
 </header>
@@ -186,102 +183,125 @@ footer {
 
 <div class="container">
 
-    <section class="card hero">
+    <section class="card" id="about">
         <h2>Welcome to K4JLB</h2>
+
         <p>
             Amateur Radio enthusiast and software developer working with
             AllStarLink, Raspberry Pi, Linux and open-source projects.
         </p>
+
         <p>
-            <a href="https://github.com/k4jlb" target="_blank" rel="noopener noreferrer">
+            This website features my amateur radio projects, software
+            development work, and other technical interests.
+        </p>
+
+        <p>
+            <a href="https://github.com/k4jlb"
+               target="_blank"
+               rel="noopener noreferrer">
                 Visit My GitHub Profile →
             </a>
         </p>
     </section>
 
-    <section id="about" class="card">
-        <h2>About K4JLB</h2>
-        <p>
-            Welcome! This website showcases my amateur radio activities,
-            software development projects and contributions to the
-            open-source community.
-        </p>
-        <p>
-            My interests include AllStarLink 3, Linux, Raspberry Pi,
-            radio networking and developing useful tools for amateur
-            radio operators.
-        </p>
-    </section>
-
-    <section id="projects">
+    <section class="card" id="projects">
         <h2>Featured Projects</h2>
 
-        <div class="project-grid">
+        <div class="project">
+            <h3>StumpyWare</h3>
+            <p>
+                A free add-on for AllStarLink 3 nodes, providing additional
+                functionality and an easy-to-use interface.
+            </p>
+            <a class="project-link"
+               href="https://github.com/k4jlb/stumpyware"
+               target="_blank"
+               rel="noopener noreferrer">
+                View Repository →
+            </a>
+        </div>
 
-            <div class="project">
-                <h3>StumpyWare</h3>
-                <p>
-                    A free GPL-3.0 add-on for AllStarLink 3, providing
-                    additional functionality and integration with AllScan.
-                </p>
-                <a href="https://github.com/k4jlb/stumpyware" target="_blank" rel="noopener noreferrer">
-                    View StumpyWare on GitHub →
-                </a>
-            </div>
-
-            <div class="project">
-                <h3>AllStarLink 3</h3>
-                <p>
-                    Software, tools and projects related to amateur radio
-                    communications and AllStarLink node management.
-                </p>
-                <a href="https://www.allstarlink.org/" target="_blank" rel="noopener noreferrer">
-                    Visit AllStarLink →
-                </a>
-            </div>
-
+        <div class="project">
+            <h3>AllStarLink</h3>
+            <p>
+                Amateur radio networking and software projects involving
+                AllStarLink, node operation, and related tools.
+            </p>
+            <a class="project-link"
+               href="https://github.com/AllStarLink"
+               target="_blank"
+               rel="noopener noreferrer">
+                View AllStarLink →
+            </a>
         </div>
     </section>
 
-    <section id="repositories">
-        <h2>My GitHub Repositories</h2>
+    <section class="card" id="repositories">
+        <h2>GitHub Repositories</h2>
+
         <p>
-            Explore my public software projects below. This list
-            automatically retrieves my public repositories from GitHub.
+            Browse my public GitHub projects and repositories.
         </p>
 
-        <div id="repo-list" class="project-grid">
+        <div id="repo-list">
             <p>Loading GitHub repositories...</p>
         </div>
     </section>
 
-    <section id="contact" class="card">
-        <h2>Contact K4JLB</h2>
+    <section class="card" id="contact">
+        <h2>Contact</h2>
 
         <p>
-            Email:
+            For questions or information about my projects, contact me by email.
+        </p>
+
+        <p>
             <a href="mailto:k4jlb@outlook.com">
                 k4jlb@outlook.com
             </a>
         </p>
-
-        <p>
-            GitHub:
-            <a href="https://github.com/k4jlb" target="_blank" rel="noopener noreferrer">
-                github.com/k4jlb
-            </a>
-        </p>
-
-        <p>Amateur Radio Callsign: K4JLB</p>
     </section>
 
 </div>
 
 <footer>
-    © 2026 K4JLB | Amateur Radio & Open Source Software
+    <p>© 2026 K4JLB | Amateur Radio & Software</p>
+    <p>
+        <a href="https://github.com/k4jlb"
+           target="_blank"
+           rel="noopener noreferrer">GitHub</a>
+    </p>
 </footer>
 
 <script>
+const CLICK_TRACKER_URL =
+"https://script.google.com/macros/s/AKfycbz4TMQ2Y1hLp3hEXlX11Rucyc1ggrYNaikWWT2l90gGkS74vGQk6CYtbJeALLPRE-ef1A/exec";
+
+// Record a click without interrupting the visitor's navigation.
+function recordProjectClick() {
+    const beacon = new Image();
+    beacon.src = CLICK_TRACKER_URL + "?t=" + Date.now();
+}
+
+// Count clicks on GitHub repository links.
+document.addEventListener("click", function(event) {
+    const link = event.target.closest("a");
+
+    if (!link || !link.href) return;
+
+    try {
+        const url = new URL(link.href);
+
+        if (url.hostname === "github.com") {
+            recordProjectClick();
+        }
+    } catch (error) {
+        // Ignore invalid links.
+    }
+});
+
+// Load public repositories from GitHub.
 async function loadRepositories() {
     const container = document.getElementById("repo-list");
 
@@ -303,13 +323,29 @@ async function loadRepositories() {
             .forEach(repo => {
                 const card = document.createElement("div");
                 card.className = "project";
+                card.style.cursor = "pointer";
+
+                // Clicking the card itself opens its repository.
+                card.addEventListener("click", function(event) {
+                    if (event.target.closest("a")) return;
+
+                    recordProjectClick();
+
+                    window.open(
+                        repo.html_url,
+                        "_blank",
+                        "noopener,noreferrer"
+                    );
+                });
 
                 const title = document.createElement("h3");
                 const titleLink = document.createElement("a");
+
                 titleLink.href = repo.html_url;
                 titleLink.target = "_blank";
                 titleLink.rel = "noopener noreferrer";
                 titleLink.textContent = repo.name;
+
                 title.appendChild(titleLink);
 
                 const description = document.createElement("p");
@@ -317,6 +353,7 @@ async function loadRepositories() {
                     repo.description || "Public GitHub project by K4JLB.";
 
                 const link = document.createElement("a");
+                link.className = "project-link";
                 link.href = repo.html_url;
                 link.target = "_blank";
                 link.rel = "noopener noreferrer";
@@ -330,12 +367,12 @@ async function loadRepositories() {
             });
 
         if (container.innerHTML === "") {
-            container.textContent = "No repositories found.";
+            container.textContent = "No public repositories found.";
         }
 
     } catch (error) {
         container.textContent =
-            "Unable to load repositories. Please visit github.com/k4jlb.";
+            "Unable to load GitHub repositories at this time.";
     }
 }
 
